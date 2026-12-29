@@ -1,0 +1,632 @@
+[
+  {
+    "slug": "ac-condenser-disconnect-conduit",
+    "files": {
+      "webp": "/images/gallery/ac-condenser-disconnect-conduit.webp",
+      "jpg": "/images/gallery/ac-condenser-disconnect-conduit.jpg",
+      "thumb_webp": "/images/gallery/thumbs/ac-condenser-disconnect-conduit.webp",
+      "thumb_jpg": "/images/gallery/thumbs/ac-condenser-disconnect-conduit.jpg"
+    },
+    "width": 1600,
+    "height": 1183,
+    "thumbnail": {
+      "width": 600,
+      "height": 443
+    },
+    "caption": "Conduit and disconnect for an outdoor air conditioner",
+    "alt": "Gray electrical conduit running along house siding to a disconnect beside an air conditioner",
+    "category": "Wiring & Dedicated Circuits",
+    "city": null,
+    "include": true,
+    "concern": "An EV charger plug is partially visible at the right edge."
+  },
+  {
+    "slug": "spark-doc-electric-ambulance-dogs",
+    "files": {
+      "webp": null,
+      "jpg": null,
+      "thumb_webp": null,
+      "thumb_jpg": null
+    },
+    "width": 1600,
+    "height": 1183,
+    "thumbnail": {
+      "width": 600,
+      "height": 443
+    },
+    "caption": "Two dogs riding in the Spark Doc Electric ambulance",
+    "alt": "Two dogs looking through the windshield of a Spark Doc Electric ambulance, with the caption Spark Dogs",
+    "category": "Behind the Scenes",
+    "city": null,
+    "include": false,
+    "concern": "Social media photo with a burned-in caption; not an electrical project. Better suited to social posts."
+  },
+  {
+    "slug": "blue-house-electrical-service-before-after",
+    "files": {
+      "webp": "/images/gallery/blue-house-electrical-service-before-after.webp",
+      "jpg": "/images/gallery/blue-house-electrical-service-before-after.jpg",
+      "thumb_webp": "/images/gallery/thumbs/blue-house-electrical-service-before-after.webp",
+      "thumb_jpg": "/images/gallery/thumbs/blue-house-electrical-service-before-after.jpg"
+    },
+    "width": 1600,
+    "height": 1126,
+    "thumbnail": {
+      "width": 600,
+      "height": 422
+    },
+    "caption": "Before and after: electrical service update on a blue house",
+    "alt": "Before and after views of an electrical service and conduit on the side of a blue house",
+    "category": "Electrical Service",
+    "city": null,
+    "include": true,
+    "concern": null
+  },
+  {
+    "slug": "holiday-photo-spark-doc-electric-ambulance",
+    "files": {
+      "webp": null,
+      "jpg": null,
+      "thumb_webp": null,
+      "thumb_jpg": null
+    },
+    "width": 1264,
+    "height": 1059,
+    "thumbnail": {
+      "width": 600,
+      "height": 503
+    },
+    "caption": "Holiday photo beside the Spark Doc Electric ambulance",
+    "alt": "A person in a holiday sweater standing beside the Spark Doc Electric ambulance",
+    "category": "Behind the Scenes",
+    "city": null,
+    "include": false,
+    "concern": "Seasonal personal photo showing a recognizable Spark Doc Electric team member; does not show electrical work. Could fit a social post."
+  },
+  {
+    "slug": "outdoor-electrical-box-wiring",
+    "files": {
+      "webp": "/images/gallery/outdoor-electrical-box-wiring.webp",
+      "jpg": "/images/gallery/outdoor-electrical-box-wiring.jpg",
+      "thumb_webp": "/images/gallery/thumbs/outdoor-electrical-box-wiring.webp",
+      "thumb_jpg": "/images/gallery/thumbs/outdoor-electrical-box-wiring.jpg"
+    },
+    "width": 1204,
+    "height": 1600,
+    "thumbnail": {
+      "width": 451,
+      "height": 600
+    },
+    "caption": "Wiring outdoor electrical boxes on a post",
+    "alt": "Spark Doc Electric electrician using a drill to work on stacked outdoor electrical boxes",
+    "category": "Wiring & Dedicated Circuits",
+    "city": null,
+    "include": true,
+    "concern": "A Spark Doc Electric team member's face is recognizable; no customer is shown."
+  },
+  {
+    "slug": "solar-charge-controller-inverter-wiring",
+    "files": {
+      "webp": "/images/gallery/solar-charge-controller-inverter-wiring.webp",
+      "jpg": "/images/gallery/solar-charge-controller-inverter-wiring.jpg",
+      "thumb_webp": "/images/gallery/thumbs/solar-charge-controller-inverter-wiring.webp",
+      "thumb_jpg": "/images/gallery/thumbs/solar-charge-controller-inverter-wiring.jpg"
+    },
+    "width": 1204,
+    "height": 1600,
+    "thumbnail": {
+      "width": 451,
+      "height": 600
+    },
+    "caption": "Wiring a solar charge controller and inverter",
+    "alt": "Electrician viewed from behind wiring a wall-mounted solar charge controller and inverter",
+    "category": "Wiring & Dedicated Circuits",
+    "city": null,
+    "include": true,
+    "concern": "Work in progress with loose wiring and a cluttered work area."
+  },
+  {
+    "slug": "custom-electric-bike",
+    "files": {
+      "webp": null,
+      "jpg": null,
+      "thumb_webp": null,
+      "thumb_jpg": null
+    },
+    "width": 1600,
+    "height": 1183,
+    "thumbnail": {
+      "width": 600,
+      "height": 443
+    },
+    "caption": "Custom electric bike",
+    "alt": "Custom electric bike parked in a garage",
+    "category": "Behind the Scenes",
+    "city": null,
+    "include": false,
+    "concern": "Off-brand personal project rather than residential electrical work. The vehicle license plate in the background was already blurred in the original."
+  },
+  {
+    "slug": "exterior-gooseneck-lights",
+    "files": {
+      "webp": "/images/gallery/exterior-gooseneck-lights.webp",
+      "jpg": "/images/gallery/exterior-gooseneck-lights.jpg",
+      "thumb_webp": "/images/gallery/thumbs/exterior-gooseneck-lights.webp",
+      "thumb_jpg": "/images/gallery/thumbs/exterior-gooseneck-lights.jpg"
+    },
+    "width": 1600,
+    "height": 1183,
+    "thumbnail": {
+      "width": 600,
+      "height": 443
+    },
+    "caption": "Exterior gooseneck lights",
+    "alt": "Three black gooseneck lights mounted above windows on the exterior of a house",
+    "category": "Lighting",
+    "city": null,
+    "include": true,
+    "concern": "A parked car is faintly reflected in a lower window; no plate is readable."
+  },
+  {
+    "slug": "deck-stairs-retaining-wall-lighting",
+    "files": {
+      "webp": "/images/gallery/deck-stairs-retaining-wall-lighting.webp",
+      "jpg": "/images/gallery/deck-stairs-retaining-wall-lighting.jpg",
+      "thumb_webp": "/images/gallery/thumbs/deck-stairs-retaining-wall-lighting.webp",
+      "thumb_jpg": "/images/gallery/thumbs/deck-stairs-retaining-wall-lighting.jpg"
+    },
+    "width": 1600,
+    "height": 1183,
+    "thumbnail": {
+      "width": 600,
+      "height": 443
+    },
+    "caption": "Lighting for deck stairs and a retaining wall",
+    "alt": "Warm lights along wooden deck stairs and a retaining wall at dusk",
+    "category": "Lighting",
+    "city": null,
+    "include": true,
+    "concern": "Somewhat dark dusk photo with seasonal decorations."
+  },
+  {
+    "slug": "deck-and-retaining-wall-lighting-wide",
+    "files": {
+      "webp": "/images/gallery/deck-and-retaining-wall-lighting-wide.webp",
+      "jpg": "/images/gallery/deck-and-retaining-wall-lighting-wide.jpg",
+      "thumb_webp": "/images/gallery/thumbs/deck-and-retaining-wall-lighting-wide.webp",
+      "thumb_jpg": "/images/gallery/thumbs/deck-and-retaining-wall-lighting-wide.jpg"
+    },
+    "width": 1600,
+    "height": 1183,
+    "thumbnail": {
+      "width": 600,
+      "height": 443
+    },
+    "caption": "Deck and retaining wall lighting at dusk",
+    "alt": "Wide view of illuminated deck stairs, retaining wall, and upper deck",
+    "category": "Lighting",
+    "city": null,
+    "include": true,
+    "concern": "Some construction debris is visible; same project as the other deck lighting photo."
+  },
+  {
+    "slug": "basement-panel-playful-photo",
+    "files": {
+      "webp": null,
+      "jpg": null,
+      "thumb_webp": null,
+      "thumb_jpg": null
+    },
+    "width": 1204,
+    "height": 1600,
+    "thumbnail": {
+      "width": 451,
+      "height": 600
+    },
+    "caption": "A basement electrical panel with a playful face",
+    "alt": "Closed gray electrical panel in a basement decorated with googly eyes, captioned happy panel",
+    "category": "Behind the Scenes",
+    "city": null,
+    "include": false,
+    "concern": "Novelty image with a burned-in joke caption; better suited to social media."
+  },
+  {
+    "slug": "attic-junction-box-wiring",
+    "files": {
+      "webp": "/images/gallery/attic-junction-box-wiring.webp",
+      "jpg": "/images/gallery/attic-junction-box-wiring.jpg",
+      "thumb_webp": "/images/gallery/thumbs/attic-junction-box-wiring.webp",
+      "thumb_jpg": "/images/gallery/thumbs/attic-junction-box-wiring.jpg"
+    },
+    "width": 1204,
+    "height": 1600,
+    "thumbnail": {
+      "width": 451,
+      "height": 600
+    },
+    "caption": "Junction box connections in an attic",
+    "alt": "Metal junction box connecting yellow electrical cables mounted on attic framing",
+    "category": "Wiring & Dedicated Circuits",
+    "city": null,
+    "include": true,
+    "concern": null
+  },
+  {
+    "slug": "meter-base-interior-wiring",
+    "files": {
+      "webp": "/images/gallery/meter-base-interior-wiring.webp",
+      "jpg": "/images/gallery/meter-base-interior-wiring.jpg",
+      "thumb_webp": "/images/gallery/thumbs/meter-base-interior-wiring.webp",
+      "thumb_jpg": "/images/gallery/thumbs/meter-base-interior-wiring.jpg"
+    },
+    "width": 1600,
+    "height": 1162,
+    "thumbnail": {
+      "width": 600,
+      "height": 436
+    },
+    "caption": "Inside an electrical meter base",
+    "alt": "Interior of an electrical meter base showing meter jaws and service conductors",
+    "category": "Electrical Service",
+    "city": null,
+    "include": true,
+    "concern": null
+  },
+  {
+    "slug": "meter-main-riser-installation-progress",
+    "files": {
+      "webp": null,
+      "jpg": null,
+      "thumb_webp": null,
+      "thumb_jpg": null
+    },
+    "width": 1204,
+    "height": 1600,
+    "thumbnail": {
+      "width": 451,
+      "height": 600
+    },
+    "caption": "Meter-main installation in progress",
+    "alt": "Open meter-main enclosure with conduit and wires hanging from the roofline",
+    "category": "Electrical Service",
+    "city": null,
+    "include": false,
+    "concern": "Unfinished installation with exposed equipment and loose hanging wires; stronger service photos are available."
+  },
+  {
+    "slug": "mini-split-conduit-disconnect",
+    "files": {
+      "webp": "/images/gallery/mini-split-conduit-disconnect.webp",
+      "jpg": "/images/gallery/mini-split-conduit-disconnect.jpg",
+      "thumb_webp": "/images/gallery/thumbs/mini-split-conduit-disconnect.webp",
+      "thumb_jpg": "/images/gallery/thumbs/mini-split-conduit-disconnect.jpg"
+    },
+    "width": 1600,
+    "height": 1161,
+    "thumbnail": {
+      "width": 600,
+      "height": 435
+    },
+    "caption": "Conduit and disconnect for a mini-split",
+    "alt": "Gray conduit and wall-mounted disconnect serving an outdoor mini-split unit",
+    "category": "Wiring & Dedicated Circuits",
+    "city": null,
+    "include": true,
+    "concern": null
+  },
+  {
+    "slug": "new-construction-electrical-panel-wiring",
+    "files": {
+      "webp": "/images/gallery/new-construction-electrical-panel-wiring.webp",
+      "jpg": "/images/gallery/new-construction-electrical-panel-wiring.jpg",
+      "thumb_webp": "/images/gallery/thumbs/new-construction-electrical-panel-wiring.webp",
+      "thumb_jpg": "/images/gallery/thumbs/new-construction-electrical-panel-wiring.jpg"
+    },
+    "width": 1204,
+    "height": 1600,
+    "thumbnail": {
+      "width": 451,
+      "height": 600
+    },
+    "caption": "Electrical panel wiring in new construction",
+    "alt": "Electrical panel with numerous cables routed between wooden studs in a new building",
+    "category": "Electrical Panels",
+    "city": null,
+    "include": true,
+    "concern": null
+  },
+  {
+    "slug": "overhead-electrical-service-blue-siding",
+    "files": {
+      "webp": "/images/gallery/overhead-electrical-service-blue-siding.webp",
+      "jpg": "/images/gallery/overhead-electrical-service-blue-siding.jpg",
+      "thumb_webp": "/images/gallery/thumbs/overhead-electrical-service-blue-siding.webp",
+      "thumb_jpg": "/images/gallery/thumbs/overhead-electrical-service-blue-siding.jpg"
+    },
+    "width": 1197,
+    "height": 1600,
+    "thumbnail": {
+      "width": 449,
+      "height": 600
+    },
+    "caption": "Overhead electrical service on a blue-sided house",
+    "alt": "Overhead electrical service mast, conduit, and meter-main on a house with blue siding",
+    "category": "Electrical Service",
+    "city": null,
+    "include": true,
+    "concern": null
+  },
+  {
+    "slug": "overhead-electrical-service-brick-house",
+    "files": {
+      "webp": "/images/gallery/overhead-electrical-service-brick-house.webp",
+      "jpg": "/images/gallery/overhead-electrical-service-brick-house.jpg",
+      "thumb_webp": "/images/gallery/thumbs/overhead-electrical-service-brick-house.webp",
+      "thumb_jpg": "/images/gallery/thumbs/overhead-electrical-service-brick-house.jpg"
+    },
+    "width": 1197,
+    "height": 1600,
+    "thumbnail": {
+      "width": 449,
+      "height": 600
+    },
+    "caption": "Overhead electrical service on a brick house",
+    "alt": "Overhead service conduit and meter-main installed on a brick house",
+    "category": "Electrical Service",
+    "city": null,
+    "include": true,
+    "concern": "A very small distant person appears in the neighboring yard; not identifiable."
+  },
+  {
+    "slug": "electrical-panel-replacement-progress",
+    "files": {
+      "webp": "/images/gallery/electrical-panel-replacement-progress.webp",
+      "jpg": "/images/gallery/electrical-panel-replacement-progress.jpg",
+      "thumb_webp": "/images/gallery/thumbs/electrical-panel-replacement-progress.webp",
+      "thumb_jpg": "/images/gallery/thumbs/electrical-panel-replacement-progress.jpg"
+    },
+    "width": 1600,
+    "height": 749,
+    "thumbnail": {
+      "width": 600,
+      "height": 281
+    },
+    "caption": "Panel replacement from reset breakers to the finished panel",
+    "alt": "Three views of an electrical panel labeled breakers on, breakers off, and finished panel",
+    "category": "Electrical Panels",
+    "city": null,
+    "include": true,
+    "concern": "Shows the same replacement panel as two other photos."
+  },
+  {
+    "slug": "electrical-panel-neat-interior-wiring",
+    "files": {
+      "webp": "/images/gallery/electrical-panel-neat-interior-wiring.webp",
+      "jpg": "/images/gallery/electrical-panel-neat-interior-wiring.jpg",
+      "thumb_webp": "/images/gallery/thumbs/electrical-panel-neat-interior-wiring.webp",
+      "thumb_jpg": "/images/gallery/thumbs/electrical-panel-neat-interior-wiring.jpg"
+    },
+    "width": 1204,
+    "height": 1600,
+    "thumbnail": {
+      "width": 451,
+      "height": 600
+    },
+    "caption": "Organized wiring inside an electrical panel",
+    "alt": "Open electrical panel with neatly arranged conductors looped along the sides",
+    "category": "Electrical Panels",
+    "city": null,
+    "include": true,
+    "concern": null
+  },
+  {
+    "slug": "multi-circuit-electrical-panel",
+    "files": {
+      "webp": "/images/gallery/multi-circuit-electrical-panel.webp",
+      "jpg": "/images/gallery/multi-circuit-electrical-panel.jpg",
+      "thumb_webp": "/images/gallery/thumbs/multi-circuit-electrical-panel.webp",
+      "thumb_jpg": "/images/gallery/thumbs/multi-circuit-electrical-panel.jpg"
+    },
+    "width": 1204,
+    "height": 1600,
+    "thumbnail": {
+      "width": 451,
+      "height": 600
+    },
+    "caption": "Electrical panel with multiple branch circuits",
+    "alt": "Open electrical panel with many branch circuits and a pink cable entering from above",
+    "category": "Electrical Panels",
+    "city": null,
+    "include": true,
+    "concern": null
+  },
+  {
+    "slug": "replacement-electrical-panel",
+    "files": {
+      "webp": "/images/gallery/replacement-electrical-panel.webp",
+      "jpg": "/images/gallery/replacement-electrical-panel.jpg",
+      "thumb_webp": "/images/gallery/thumbs/replacement-electrical-panel.webp",
+      "thumb_jpg": "/images/gallery/thumbs/replacement-electrical-panel.jpg"
+    },
+    "width": 1204,
+    "height": 1600,
+    "thumbnail": {
+      "width": 451,
+      "height": 600
+    },
+    "caption": "Replacement electrical panel",
+    "alt": "Replacement electrical panel with organized wiring and installed circuit breakers",
+    "category": "Electrical Panels",
+    "city": null,
+    "include": true,
+    "concern": "Same panel as the after view in electrical-panel-replacement-before-after; can be hidden to reduce repetition."
+  },
+  {
+    "slug": "electrical-panel-replacement-before-after",
+    "files": {
+      "webp": "/images/gallery/electrical-panel-replacement-before-after.webp",
+      "jpg": "/images/gallery/electrical-panel-replacement-before-after.jpg",
+      "thumb_webp": "/images/gallery/thumbs/electrical-panel-replacement-before-after.webp",
+      "thumb_jpg": "/images/gallery/thumbs/electrical-panel-replacement-before-after.jpg"
+    },
+    "width": 1600,
+    "height": 1126,
+    "thumbnail": {
+      "width": 600,
+      "height": 422
+    },
+    "caption": "Before and after: electrical panel replacement",
+    "alt": "Side-by-side comparison of an older electrical panel and its replacement",
+    "category": "Electrical Panels",
+    "city": null,
+    "include": true,
+    "concern": null
+  },
+  {
+    "slug": "basement-electrical-panel-stone-wall",
+    "files": {
+      "webp": "/images/gallery/basement-electrical-panel-stone-wall.webp",
+      "jpg": "/images/gallery/basement-electrical-panel-stone-wall.jpg",
+      "thumb_webp": "/images/gallery/thumbs/basement-electrical-panel-stone-wall.webp",
+      "thumb_jpg": "/images/gallery/thumbs/basement-electrical-panel-stone-wall.jpg"
+    },
+    "width": 1204,
+    "height": 1600,
+    "thumbnail": {
+      "width": 451,
+      "height": 600
+    },
+    "caption": "Electrical panel in a stone-walled basement",
+    "alt": "Open electrical panel mounted on a wooden backer beside an outlet and a stone basement wall",
+    "category": "Electrical Panels",
+    "city": null,
+    "include": true,
+    "concern": null
+  },
+  {
+    "slug": "pool-pump-underground-conduit",
+    "files": {
+      "webp": "/images/gallery/pool-pump-underground-conduit.webp",
+      "jpg": "/images/gallery/pool-pump-underground-conduit.jpg",
+      "thumb_webp": "/images/gallery/thumbs/pool-pump-underground-conduit.webp",
+      "thumb_jpg": "/images/gallery/thumbs/pool-pump-underground-conduit.jpg"
+    },
+    "width": 1204,
+    "height": 1600,
+    "thumbnail": {
+      "width": 451,
+      "height": 600
+    },
+    "caption": "Underground conduit for a pool pump",
+    "alt": "Gray conduit in a backyard trench running to an electrical box beside a pool pump and filter",
+    "category": "Wiring & Dedicated Circuits",
+    "city": null,
+    "include": true,
+    "concern": "Work in progress with an open trench."
+  },
+  {
+    "slug": "red-barn-underground-electrical-service",
+    "files": {
+      "webp": "/images/gallery/red-barn-underground-electrical-service.webp",
+      "jpg": "/images/gallery/red-barn-underground-electrical-service.jpg",
+      "thumb_webp": "/images/gallery/thumbs/red-barn-underground-electrical-service.webp",
+      "thumb_jpg": "/images/gallery/thumbs/red-barn-underground-electrical-service.jpg"
+    },
+    "width": 1600,
+    "height": 1183,
+    "thumbnail": {
+      "width": 600,
+      "height": 443
+    },
+    "caption": "Underground electrical service for a barn",
+    "alt": "Meter base and disconnect on a red barn with conduit entering a long trench",
+    "category": "Electrical Service",
+    "city": null,
+    "include": true,
+    "concern": "Work in progress with an open trench."
+  },
+  {
+    "slug": "new-construction-rough-in-panel",
+    "files": {
+      "webp": "/images/gallery/new-construction-rough-in-panel.webp",
+      "jpg": "/images/gallery/new-construction-rough-in-panel.jpg",
+      "thumb_webp": "/images/gallery/thumbs/new-construction-rough-in-panel.webp",
+      "thumb_jpg": "/images/gallery/thumbs/new-construction-rough-in-panel.jpg"
+    },
+    "width": 1600,
+    "height": 1183,
+    "thumbnail": {
+      "width": 600,
+      "height": 443
+    },
+    "caption": "Rough-in wiring for a new construction panel",
+    "alt": "Electrical panel mounted between unfinished wall studs with cables entering from above",
+    "category": "Electrical Panels",
+    "city": null,
+    "include": true,
+    "concern": "Active construction site with building materials in the foreground."
+  },
+  {
+    "slug": "overhead-electrical-service-upgrade-before-after",
+    "files": {
+      "webp": "/images/gallery/overhead-electrical-service-upgrade-before-after.webp",
+      "jpg": "/images/gallery/overhead-electrical-service-upgrade-before-after.jpg",
+      "thumb_webp": "/images/gallery/thumbs/overhead-electrical-service-upgrade-before-after.webp",
+      "thumb_jpg": "/images/gallery/thumbs/overhead-electrical-service-upgrade-before-after.jpg"
+    },
+    "width": 1600,
+    "height": 1126,
+    "thumbnail": {
+      "width": 600,
+      "height": 422
+    },
+    "caption": "Before and after: overhead electrical service upgrade",
+    "alt": "Before and after views of an older overhead meter service replaced with a new meter and disconnect",
+    "category": "Electrical Service",
+    "city": null,
+    "include": true,
+    "concern": "A small loose wire hangs below the new equipment in the after view."
+  },
+  {
+    "slug": "work-truck-behind-the-scenes",
+    "files": {
+      "webp": null,
+      "jpg": null,
+      "thumb_webp": null,
+      "thumb_jpg": null
+    },
+    "width": 1204,
+    "height": 1600,
+    "thumbnail": {
+      "width": 451,
+      "height": 600
+    },
+    "caption": "Behind the scenes in the work truck",
+    "alt": "Interior of a work truck stocked with electrical wire and tool cases",
+    "category": "Behind the Scenes",
+    "city": null,
+    "include": false,
+    "concern": "Shows a clearly identifiable child's face and a burned-in informal caption. Kept off the public website for privacy."
+  },
+  {
+    "slug": "under-shelf-puck-lights",
+    "files": {
+      "webp": "/images/gallery/under-shelf-puck-lights.webp",
+      "jpg": "/images/gallery/under-shelf-puck-lights.jpg",
+      "thumb_webp": "/images/gallery/thumbs/under-shelf-puck-lights.webp",
+      "thumb_jpg": "/images/gallery/thumbs/under-shelf-puck-lights.jpg"
+    },
+    "width": 1600,
+    "height": 1197,
+    "thumbnail": {
+      "width": 600,
+      "height": 449
+    },
+    "caption": "Warm puck lights under a wooden shelf",
+    "alt": "Three warm puck lights mounted beneath a wooden shelf above a stained wood cabinet",
+    "category": "Lighting",
+    "city": null,
+    "include": true,
+    "concern": "Framed family photos and a certificate on the shelf were blurred in the web versions."
+  }
+]
