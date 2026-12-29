@@ -1,4 +1,4 @@
-/* Spark Doc Electric — Gallery filters and lightbox */
+/* Spark Doc Electric — Gallery lightbox */
 (function () {
   'use strict';
 
@@ -7,7 +7,6 @@
   if (!grid || !lightbox) return;
 
   var items = Array.prototype.slice.call(grid.querySelectorAll('.gallery-item'));
-  var filters = Array.prototype.slice.call(document.querySelectorAll('.gallery-filter'));
   var dialog = lightbox.querySelector('.lightbox-dialog');
   var img = document.getElementById('lightbox-image');
   var webpSource = document.getElementById('lightbox-webp');
@@ -18,41 +17,16 @@
   var nextBtn = lightbox.querySelector('.lightbox-next');
   var floatCta = document.getElementById('float-cta');
 
-  var visibleItems = items.slice();
   var currentIndex = 0;
   var lastFocus = null;
   var touchStartX = 0;
   var touchStartY = 0;
   var ignoreClick = false;
 
-  function setFilter(category) {
-    visibleItems = [];
-    items.forEach(function (item) {
-      var match = category === 'all' || item.getAttribute('data-category') === category;
-      item.hidden = !match;
-      if (match) visibleItems.push(item);
-    });
-    filters.forEach(function (btn) {
-      var active = btn.getAttribute('data-filter') === category;
-      btn.classList.toggle('is-active', active);
-      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
-    });
-  }
-
-  filters.forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      setFilter(btn.getAttribute('data-filter'));
-    });
-  });
-
-  function visibleIndexFromItem(item) {
-    return visibleItems.indexOf(item);
-  }
-
   function showImage(index) {
-    if (!visibleItems.length) return;
-    currentIndex = (index + visibleItems.length) % visibleItems.length;
-    var item = visibleItems[currentIndex];
+    if (!items.length) return;
+    currentIndex = (index + items.length) % items.length;
+    var item = items[currentIndex];
     var jpg = item.getAttribute('data-full-jpg');
     var webp = item.getAttribute('data-full-webp');
     var alt = item.getAttribute('data-alt') || '';
@@ -66,11 +40,11 @@
     if (width) img.setAttribute('width', width);
     if (height) img.setAttribute('height', height);
     captionEl.textContent = caption;
-    counterEl.textContent = (currentIndex + 1) + ' of ' + visibleItems.length;
+    counterEl.textContent = (currentIndex + 1) + ' of ' + items.length;
   }
 
   function openLightbox(item) {
-    var index = visibleIndexFromItem(item);
+    var index = items.indexOf(item);
     if (index < 0) return;
     lastFocus = item;
     showImage(index);
