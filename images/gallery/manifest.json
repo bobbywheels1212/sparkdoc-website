@@ -23,10 +23,10 @@
   {
     "slug": "spark-doc-electric-ambulance-dogs",
     "files": {
-      "webp": null,
-      "jpg": null,
-      "thumb_webp": null,
-      "thumb_jpg": null
+      "webp": "/images/gallery/spark-doc-electric-ambulance-dogs.webp",
+      "jpg": "/images/gallery/spark-doc-electric-ambulance-dogs.jpg",
+      "thumb_webp": "/images/gallery/thumbs/spark-doc-electric-ambulance-dogs.webp",
+      "thumb_jpg": "/images/gallery/thumbs/spark-doc-electric-ambulance-dogs.jpg"
     },
     "width": 1600,
     "height": 1183,
@@ -34,12 +34,12 @@
       "width": 600,
       "height": 443
     },
-    "caption": "Two dogs riding in the Spark Doc Electric ambulance",
-    "alt": "Two dogs looking through the windshield of a Spark Doc Electric ambulance, with the caption Spark Dogs",
+    "caption": "The Spark Dogs riding shotgun in the company ambulance",
+    "alt": "Two dogs sitting in the front seats of the Spark Doc Electric ambulance at night, with a Spark Dogs caption",
     "category": "Behind the Scenes",
     "city": null,
-    "include": false,
-    "concern": "Social media photo with a burned-in caption; not an electrical project. Better suited to social posts."
+    "include": true,
+    "concern": "Social photo of the company ambulance with a burned-in 'Spark Dogs' caption."
   },
   {
     "slug": "blue-house-electrical-service-before-after",
@@ -65,10 +65,10 @@
   {
     "slug": "holiday-photo-spark-doc-electric-ambulance",
     "files": {
-      "webp": null,
-      "jpg": null,
-      "thumb_webp": null,
-      "thumb_jpg": null
+      "webp": "/images/gallery/holiday-photo-spark-doc-electric-ambulance.webp",
+      "jpg": "/images/gallery/holiday-photo-spark-doc-electric-ambulance.jpg",
+      "thumb_webp": "/images/gallery/thumbs/holiday-photo-spark-doc-electric-ambulance.webp",
+      "thumb_jpg": "/images/gallery/thumbs/holiday-photo-spark-doc-electric-ambulance.jpg"
     },
     "width": 1264,
     "height": 1059,
@@ -76,12 +76,12 @@
       "width": 600,
       "height": 503
     },
-    "caption": "Holiday photo beside the Spark Doc Electric ambulance",
-    "alt": "A person in a holiday sweater standing beside the Spark Doc Electric ambulance",
+    "caption": "Holiday spirit beside the Spark Doc Electric ambulance",
+    "alt": "A Spark Doc Electric team member in a holiday sweater leaning against the branded ambulance",
     "category": "Behind the Scenes",
     "city": null,
-    "include": false,
-    "concern": "Seasonal personal photo showing a recognizable Spark Doc Electric team member; does not show electrical work. Could fit a social post."
+    "include": true,
+    "concern": "Seasonal photo showing a recognizable Spark Doc Electric team member beside the company ambulance."
   },
   {
     "slug": "outdoor-electrical-box-wiring",
@@ -128,10 +128,10 @@
   {
     "slug": "custom-electric-bike",
     "files": {
-      "webp": null,
-      "jpg": null,
-      "thumb_webp": null,
-      "thumb_jpg": null
+      "webp": "/images/gallery/custom-electric-bike.webp",
+      "jpg": "/images/gallery/custom-electric-bike.jpg",
+      "thumb_webp": "/images/gallery/thumbs/custom-electric-bike.webp",
+      "thumb_jpg": "/images/gallery/thumbs/custom-electric-bike.jpg"
     },
     "width": 1600,
     "height": 1183,
@@ -139,12 +139,12 @@
       "width": 600,
       "height": 443
     },
-    "caption": "Custom electric bike",
-    "alt": "Custom electric bike parked in a garage",
+    "caption": "A custom 5kW 72V electric bike build",
+    "alt": "Custom blue electric bike with a battery pack parked on a driveway beside a trailer",
     "category": "Behind the Scenes",
     "city": null,
-    "include": false,
-    "concern": "Off-brand personal project rather than residential electrical work. The vehicle license plate in the background was already blurred in the original."
+    "include": true,
+    "concern": "Personal custom electric bike project, included for personality. License plate in the background is blurred."
   },
   {
     "slug": "exterior-gooseneck-lights",
@@ -212,10 +212,10 @@
   {
     "slug": "basement-panel-playful-photo",
     "files": {
-      "webp": null,
-      "jpg": null,
-      "thumb_webp": null,
-      "thumb_jpg": null
+      "webp": "/images/gallery/basement-panel-playful-photo.webp",
+      "jpg": "/images/gallery/basement-panel-playful-photo.jpg",
+      "thumb_webp": "/images/gallery/thumbs/basement-panel-playful-photo.webp",
+      "thumb_jpg": "/images/gallery/thumbs/basement-panel-playful-photo.jpg"
     },
     "width": 1204,
     "height": 1600,
@@ -223,12 +223,12 @@
       "width": 451,
       "height": 600
     },
-    "caption": "A basement electrical panel with a playful face",
-    "alt": "Closed gray electrical panel in a basement decorated with googly eyes, captioned happy panel",
+    "caption": "A happy panel after a clean basement install",
+    "alt": "Closed gray electrical panel on a basement wall with googly eyes on the meter, captioned happy panel",
     "category": "Behind the Scenes",
     "city": null,
-    "include": false,
-    "concern": "Novelty image with a burned-in joke caption; better suited to social media."
+    "include": true,
+    "concern": "Playful finished-panel photo with a burned-in 'happy panel' caption."
   },
   {
     "slug": "attic-junction-box-wiring",

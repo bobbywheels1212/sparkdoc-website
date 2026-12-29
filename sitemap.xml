@@ -169,6 +169,14 @@
     <priority>0.7</priority>
   </url>
 
+  <!-- Gallery -->
+  <url>
+    <loc>https://sparkdockc.com/gallery</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
   <!-- About / Contact -->
   <url>
     <loc>https://sparkdockc.com/about</loc>
