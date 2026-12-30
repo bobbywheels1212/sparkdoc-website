@@ -1,11 +1,11 @@
 [
   {
-    "slug": "ac-condenser-disconnect-conduit",
+    "slug": "hot-tub-circuit-disconnect",
     "files": {
-      "webp": "/images/gallery/ac-condenser-disconnect-conduit.webp",
-      "jpg": "/images/gallery/ac-condenser-disconnect-conduit.jpg",
-      "thumb_webp": "/images/gallery/thumbs/ac-condenser-disconnect-conduit.webp",
-      "thumb_jpg": "/images/gallery/thumbs/ac-condenser-disconnect-conduit.jpg"
+      "webp": "/images/gallery/hot-tub-circuit-disconnect.webp",
+      "jpg": "/images/gallery/hot-tub-circuit-disconnect.jpg",
+      "thumb_webp": "/images/gallery/thumbs/hot-tub-circuit-disconnect.webp",
+      "thumb_jpg": "/images/gallery/thumbs/hot-tub-circuit-disconnect.jpg"
     },
     "width": 1600,
     "height": 1183,
@@ -13,12 +13,12 @@
       "width": 600,
       "height": 443
     },
-    "caption": "Conduit and disconnect for an outdoor air conditioner",
-    "alt": "Gray electrical conduit running along house siding to a disconnect beside an air conditioner",
+    "caption": "Hot tub circuit",
+    "alt": "Gray electrical conduit and a disconnect on house siding for a hot tub circuit, with an outdoor unit nearby",
     "category": "Wiring & Dedicated Circuits",
     "city": null,
     "include": true,
-    "concern": "An EV charger plug is partially visible at the right edge."
+    "concern": "Outdoor unit and equipment are visible beside the hot tub circuit conduit and disconnect."
   },
   {
     "slug": "spark-doc-electric-ambulance-dogs",
@@ -34,7 +34,7 @@
       "width": 600,
       "height": 443
     },
-    "caption": "The Spark Dogs riding shotgun in the company ambulance",
+    "caption": "The Spark Dogs are on the job!",
     "alt": "Two dogs sitting in the front seats of the Spark Doc Electric ambulance at night, with a Spark Dogs caption",
     "category": "Behind the Scenes",
     "city": null,
@@ -55,7 +55,7 @@
       "width": 600,
       "height": 422
     },
-    "caption": "Before and after: electrical service update on a blue house",
+    "caption": "The blue house gets some fresh new service equipment",
     "alt": "Before and after views of an electrical service and conduit on the side of a blue house",
     "category": "Electrical Service",
     "city": null,
@@ -76,7 +76,7 @@
       "width": 600,
       "height": 503
     },
-    "caption": "Holiday spirit beside the Spark Doc Electric ambulance",
+    "caption": "New SDE merch is in!",
     "alt": "A Spark Doc Electric team member in a holiday sweater leaning against the branded ambulance",
     "category": "Behind the Scenes",
     "city": null,
@@ -84,12 +84,12 @@
     "concern": "Seasonal photo showing a recognizable Spark Doc Electric team member beside the company ambulance."
   },
   {
-    "slug": "outdoor-electrical-box-wiring",
+    "slug": "off-grid-solar-disconnects",
     "files": {
-      "webp": "/images/gallery/outdoor-electrical-box-wiring.webp",
-      "jpg": "/images/gallery/outdoor-electrical-box-wiring.jpg",
-      "thumb_webp": "/images/gallery/thumbs/outdoor-electrical-box-wiring.webp",
-      "thumb_jpg": "/images/gallery/thumbs/outdoor-electrical-box-wiring.jpg"
+      "webp": "/images/gallery/off-grid-solar-disconnects.webp",
+      "jpg": "/images/gallery/off-grid-solar-disconnects.jpg",
+      "thumb_webp": "/images/gallery/thumbs/off-grid-solar-disconnects.webp",
+      "thumb_jpg": "/images/gallery/thumbs/off-grid-solar-disconnects.jpg"
     },
     "width": 1204,
     "height": 1600,
@@ -97,8 +97,8 @@
       "width": 451,
       "height": 600
     },
-    "caption": "Wiring outdoor electrical boxes on a post",
-    "alt": "Spark Doc Electric electrician using a drill to work on stacked outdoor electrical boxes",
+    "caption": "Putting up the disconnects for this off-grid solar array",
+    "alt": "Spark Doc Electric electrician using a drill to install stacked disconnects on a post for an off-grid solar array",
     "category": "Wiring & Dedicated Circuits",
     "city": null,
     "include": true,
@@ -139,7 +139,7 @@
       "width": 600,
       "height": 443
     },
-    "caption": "A custom 5kW 72V electric bike build",
+    "caption": "When you like to bike + you’re also a master electrician = This 72v, 5kW scream machine",
     "alt": "Custom blue electric bike with a battery pack parked on a driveway beside a trailer",
     "category": "Behind the Scenes",
     "city": null,
@@ -160,7 +160,7 @@
       "width": 600,
       "height": 443
     },
-    "caption": "Exterior gooseneck lights",
+    "caption": "Custom light fixture",
     "alt": "Three black gooseneck lights mounted above windows on the exterior of a house",
     "category": "Lighting",
     "city": null,
@@ -202,7 +202,7 @@
       "width": 600,
       "height": 443
     },
-    "caption": "Deck and retaining wall lighting at dusk",
+    "caption": "Tiered retaining walls and stairs glowing in the evening light",
     "alt": "Wide view of illuminated deck stairs, retaining wall, and upper deck",
     "category": "Lighting",
     "city": null,
@@ -223,7 +223,7 @@
       "width": 451,
       "height": 600
     },
-    "caption": "A happy panel after a clean basement install",
+    "caption": "Googly eyes and open arms: this panel is having a great day",
     "alt": "Closed gray electrical panel on a basement wall with googly eyes on the meter, captioned happy panel",
     "category": "Behind the Scenes",
     "city": null,
@@ -349,7 +349,7 @@
       "width": 449,
       "height": 600
     },
-    "caption": "Overhead electrical service on a blue-sided house",
+    "caption": "Overhead service",
     "alt": "Overhead electrical service mast, conduit, and meter-main on a house with blue siding",
     "category": "Electrical Service",
     "city": null,
@@ -370,7 +370,7 @@
       "width": 449,
       "height": 600
     },
-    "caption": "Overhead electrical service on a brick house",
+    "caption": "Service work",
     "alt": "Overhead service conduit and meter-main installed on a brick house",
     "category": "Electrical Service",
     "city": null,
@@ -391,7 +391,7 @@
       "width": 600,
       "height": 281
     },
-    "caption": "Panel replacement from reset breakers to the finished panel",
+    "caption": "Yikes!",
     "alt": "Three views of an electrical panel labeled breakers on, breakers off, and finished panel",
     "category": "Electrical Panels",
     "city": null,
@@ -412,7 +412,7 @@
       "width": 451,
       "height": 600
     },
-    "caption": "Organized wiring inside an electrical panel",
+    "caption": "This is what the inside of your panel should look like",
     "alt": "Open electrical panel with neatly arranged conductors looped along the sides",
     "category": "Electrical Panels",
     "city": null,
@@ -433,7 +433,7 @@
       "width": 451,
       "height": 600
     },
-    "caption": "Electrical panel with multiple branch circuits",
+    "caption": "New panel",
     "alt": "Open electrical panel with many branch circuits and a pink cable entering from above",
     "category": "Electrical Panels",
     "city": null,
@@ -454,7 +454,7 @@
       "width": 451,
       "height": 600
     },
-    "caption": "Replacement electrical panel",
+    "caption": "Panel swap",
     "alt": "Replacement electrical panel with organized wiring and installed circuit breakers",
     "category": "Electrical Panels",
     "city": null,
@@ -496,7 +496,7 @@
       "width": 451,
       "height": 600
     },
-    "caption": "Electrical panel in a stone-walled basement",
+    "caption": "Panel swap",
     "alt": "Open electrical panel mounted on a wooden backer beside an outlet and a stone basement wall",
     "category": "Electrical Panels",
     "city": null,
@@ -525,12 +525,12 @@
     "concern": "Work in progress with an open trench."
   },
   {
-    "slug": "red-barn-underground-electrical-service",
+    "slug": "tiny-home-underground-service",
     "files": {
-      "webp": "/images/gallery/red-barn-underground-electrical-service.webp",
-      "jpg": "/images/gallery/red-barn-underground-electrical-service.jpg",
-      "thumb_webp": "/images/gallery/thumbs/red-barn-underground-electrical-service.webp",
-      "thumb_jpg": "/images/gallery/thumbs/red-barn-underground-electrical-service.jpg"
+      "webp": "/images/gallery/tiny-home-underground-service.webp",
+      "jpg": "/images/gallery/tiny-home-underground-service.jpg",
+      "thumb_webp": "/images/gallery/thumbs/tiny-home-underground-service.webp",
+      "thumb_jpg": "/images/gallery/thumbs/tiny-home-underground-service.jpg"
     },
     "width": 1600,
     "height": 1183,
@@ -538,8 +538,8 @@
       "width": 600,
       "height": 443
     },
-    "caption": "Underground electrical service for a barn",
-    "alt": "Meter base and disconnect on a red barn with conduit entering a long trench",
+    "caption": "New service on a tiny home",
+    "alt": "Meter base and disconnect on a red tiny home with conduit running into an open trench",
     "category": "Electrical Service",
     "city": null,
     "include": true,
@@ -622,7 +622,7 @@
       "width": 600,
       "height": 449
     },
-    "caption": "Warm puck lights under a wooden shelf",
+    "caption": "Three warm puck lights tucked under a dark wooden shelf",
     "alt": "Three warm puck lights mounted beneath a wooden shelf above a stained wood cabinet",
     "category": "Lighting",
     "city": null,
