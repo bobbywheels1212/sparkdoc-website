@@ -37,6 +37,9 @@ Book online: https://book.housecallpro.com/book/Spark-Doc-Electric/20d3f0cde7d64
 - /blog/partial-power-outage : Partial power outage.
 - /blog/burning-smell-or-sparks-at-panel : Burning smell or sparks at the panel.
 
+## Gallery
+- /gallery : Photos of electrical work in Olathe, Johnson County, and the Kansas City metro, plus a few behind-the-scenes shots.
+
 ## About / Contact
 - /about - /contact
 
